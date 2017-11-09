@@ -29,6 +29,8 @@ For storage, a canonical set of component files would be a `.zip` file.
 
 The basic structure of the file is a series of `<swf:SomeTag .../>` elements which correspond to chunks in the original file. However, there are various quirks and special cases. For example, the `ShowFrame` chunk marks the end of a series of frame-specific chunks (starting from the previous `ShowFrame`, or from the start of the chunk stream if this is the first to appear). Instead of encoding this end-marker directly as `<swf:ShowFrame/>`, all of the frame-specific chunks before it are moved inside an SVG group element with class name "frame", as in: `<g class="frame">...</g>`. (Another way of thinking about this is that an element of class `"frame"` has an implicit `<swf:ShowFrame/>` at the end of it.) Note that `<swf:ShowFrame/>` is still valid, and may be especially useful where there were a series of many `ShowFrame`s in a row using the optional `count` parameter -- for example, you can use `<swf:ShowFrame count="10"/>` to mean ten "empty" frames.
 
+For full details, see page: [[Movie XML]]
+
 ## `tables.jpg`
 _Corresponds to:_ `<swf:JPEGTables href="tables.jpg"/>`
 
