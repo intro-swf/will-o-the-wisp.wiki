@@ -18,7 +18,7 @@ In practice, though, there *are* aspects where perfect reconstruction would add 
 + Every chunk in the chunk stream can have either a single-byte header (where the data body is less than 63 bytes long) or a five-byte header with a 32-bit length field (if it is any longer than that). If a chunk was encoded in the original file using a five-byte header, but has a data body of less than 63 bytes, this is not preserved.
 
 ## Canonical Forms
-In JavaScript, a canonical set of component files would be a *plain object* or an *IndexedDB object store* containing a set of key/value pairs in which the key is the filename and the value is a `File` object, which should have its `.name` and `.type` properties set appropriately.
+In JavaScript, a canonical set of component files would be a **plain object** or an **IndexedDB object store** containing a set of key/value pairs in which the key is the filename and the value is a `File` object, which should have its `.name` and `.type` properties set appropriately.
 
 For storage, a canonical set of component files would be a `.zip` file.
 
