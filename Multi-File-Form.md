@@ -5,7 +5,7 @@ This page describes the component files that a SWF file is transformed into by t
 ## Lower-Case ASCII-7 Filenames With Extensions
 Filenames should only have lower-case Latin characters (`a-z`), decimal digits (`0-9`), period (`.`) and underscore (`_`).
 
-All filenames should have appropriate extensions. `.dat` is the extension to use for arbitrary binary code.
+All filenames should have appropriate extensions. `.dat` is the extension to use for arbitrary binary data.
 
 ## Flat Structure
 There is no use of folders, so all files are at the root level.
