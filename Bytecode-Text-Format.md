@@ -75,3 +75,13 @@ This project uses a text representation of ActionScript bytecode inspired by [ht
 `u8(0x31)`
 ##### wstr.sub [-3 +1]
 `u8(0x35)`
+##### str.parse/f32 [-1 +1]
+`u8(0x1B)`
+##### str.decode/f32 [-1 +1]
+`u8(0x32)`
+##### f32.encode/str [-1 +1]
+`u8(0x33)`
+##### wstr.decode/f32 [-1 +1]
+`u8(0x36)`
+##### f32.encode/wstr [-1 +1]
+`u8(0x37)`
