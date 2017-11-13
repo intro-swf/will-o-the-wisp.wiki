@@ -1,4 +1,4 @@
-This project uses a text representation of ActionScript bytecode inspired by [https://webassembly.github.io/spec/text/index.html](the WebAssembly text format).
+This project uses a text representation of ActionScript bytecode inspired by [the WebAssembly text format](https://webassembly.github.io/spec/text/index.html).
 
     (Action bool_mode=number
       ;; line comment
