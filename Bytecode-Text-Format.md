@@ -1,31 +1,26 @@
 This project uses a text representation of ActionScript bytecode inspired by [https://webassembly.github.io/spec/text/index.html](the WebAssembly text format).
 
-    (avm1 truebool=1
-      movie.play
-    )
+    (Action bool_mode=number
+      ;; line comment
+      (; long comment ;)
 
-##### movie.play
-`u8(\x06)`
-##### movie.stop
-`u8(\x07)`
-##### frame.goto 123
-`u8(0x81) u16(2) u16([int])`
-##### frame.goto "frame"
-`u8(0x8C) u16(sizeof("frame" '\0')) "frame" '\0'`
-##### frame.goto_next
-`u8(0x04)`
-##### frame.goto_previous
-`u8(0x05)`
-##### url.get "url" "target"
-`u8(0x83) u16(sizeof("url" '\0' "target" '\0')) "url" '\0' "target" '\0'`
-##### movie.toggle_quality
-`u8(0x08)`
-##### sound.stop
-`u8(0x09)`
-##### frame.wait_for 100 5
-`u8(0x8A) u16(3) u16(100) u8(5)`
-##### set_target "target"
-`u8(0x8B) u16(sizeof("target" '\0')) "target" '\0'
+      (; SWF3 actions ;)
+      GotoFrame 123 ;; u8(0x81) u16(2) u16(123)
+      GetURL "url" "target" (;
+        u8(0x83)
+        u16(sizeof("url" '\0' "target" '\0'))
+        "url" '\0' "target" '\0'
+      ;)
+      NextFrame     ;; u8(0x04)
+      PreviousFrame ;; u8(0x05)
+      Play          ;; u8(0x06)
+      Stop          ;; u8(0x07)
+      ToggleQuality ;; u8(0x08)
+      StopSounds    ;; u8(0x09)
+      WaitForFrame 100 5 ;; u8(0x8A) u16(3) u16(100) u8(5)
+      SetTarget "target" ;; u8(0x8B) u16(sizeof("target" '\0')) "target" '\0'
+      GotoLabel "label" ;; u8(0x8C) u16(sizeof("label" '\0')) "label" '\0'
+    )
 
 # Stack Operations
 
