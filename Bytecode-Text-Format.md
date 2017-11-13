@@ -14,9 +14,9 @@ This project uses a text representation of ActionScript bytecode inspired by [ht
 `u8(0x05)`
 ##### url.get "url" "target"
 `u8(0x83) u16(sizeof("url" '\0' "target" '\0')) "url" '\0' "target" '\0'`
-##### `movie.toggle_quality`
+##### movie.toggle_quality
 `u8(0x08)`
-##### `sound.stop`
+##### sound.stop
 `u8(0x09)`
 ##### frame.wait_for 100 5
 `u8(0x8A) u16(3) u16(100) u8(5)`
