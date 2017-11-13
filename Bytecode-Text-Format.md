@@ -67,4 +67,14 @@ This project uses a text representation of ActionScript bytecode inspired by [th
       Call ;; u8(0x9E)
       GotoFrame2 play=false ;; u8(0x9F) u8(0)
       GotoFrame2 play=true ;; u8(0x9F) u8(1)
+
+      ;; Nested instructions are performed first.
+      ;; For example, this:
+      (Multiply (Add (Push 5) (Push 10)) (Push 3))
+      ;; ...is equivalent to:
+      Push 5
+      Push 10
+      Add
+      Push 3
+      Multiply
     )
