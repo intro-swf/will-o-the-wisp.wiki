@@ -1,4 +1,8 @@
-This project uses a text representation of ActionScript bytecode inspired by [https://developer.mozilla.org/en-US/docs/WebAssembly/Understanding_the_text_format](the WebAssembly text format).
+This project uses a text representation of ActionScript bytecode inspired by [https://webassembly.github.io/spec/text/index.html](the WebAssembly text format).
+
+    (avm1 truebool=1
+      movie.play
+    )
 
 ##### movie.play
 `u8(\x06)`
