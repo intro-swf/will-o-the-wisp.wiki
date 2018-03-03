@@ -39,3 +39,13 @@ The context that spawned this context, or `null` if it is top-level.
 
 ### `context.stack`
 Array object for stack-based operations to push to and pop from.
+
+## Runnable Creators
+
+### `runnable.sequence(array)`
+Take an array of runnables and return a runnable that executes each in turn and returns the result of the final one.
+
+The sequence of runnables is a static snapshot of the array, not a live copy, so modifications to the passed array are not reflected.
+
+### `runnable.streamingSequence()`
+Create a runnable representing a sequence of runnables that, unlike with `.sequence()`, allows for asynchronously adding entries to the end of the sequence with `.append(runnable, isFinal)`.
