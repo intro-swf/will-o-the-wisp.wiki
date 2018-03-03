@@ -21,6 +21,7 @@ if (runnable.isImmediate) {
   var finalResult = runnable.apply(context);
   console.log(finalResult);
 }
+```
 
 ### `runnable.isContextIndependent`
 If `true`, then the runnable MUST ignore its context object, never accessing any properties or methods from it. It is acceptable to pass a `null` context to such a runnable.
