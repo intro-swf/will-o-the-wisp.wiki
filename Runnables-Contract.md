@@ -31,11 +31,11 @@ If `true`, then the runnable MUST NOT cause side-effects at all. `.isContextInde
 
 ## Context
 
-### context.spawn()
+### `context.spawn()`
 Create and return a new child context of the current context.
 
-### context.parentContext
+### `context.parentContext`
 The context that spawned this context, or `null` if it is top-level.
 
-### context.stack
+### `context.stack`
 Array object for stack-based operations to push to and pop from.
